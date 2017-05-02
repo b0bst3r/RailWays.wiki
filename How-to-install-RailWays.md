@@ -15,11 +15,7 @@ Right click your new RailWays icon and select "Instance Settings"
 
 Put a tick box in the Memory and set Maximum Memory allocation to 4096
 
-Click version in the left column and click the "Install Forge" button at the right side - pick Forge 10.13.4.1614 (top of the list) and click ok.
-
-Click launch at the bottom of that window.
-
-When Minecraft loads up to the main menu, quit the game.
+Click ok.
 
 Download the package linked on the main github page -  https://www.dropbox.com/s/bvawr3wt5ui9nv5/RailWays.zip?dl=0 (current)
 
